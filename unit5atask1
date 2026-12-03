@@ -1,0 +1,18 @@
+class Student:
+    def __init__(self, name, age):
+        self.name = name  # attribute
+        self.age = age    # attribute
+
+    def introduce(self):  # method
+        print(f"My name is {self.name}, and I am {self.age} years old.")
+
+
+# Create an object
+student1 = Student("Anu", 15)
+
+# Access attributes
+print(student1.name)
+print(student1.age)
+
+# Call a method
+student1.introduce()
