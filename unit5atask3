@@ -1,0 +1,22 @@
+class Student:
+    school = "Sunrise School"
+
+    def __init__(self, name):
+        self.name = name
+
+    def show_name(self):  # Instance method
+        print("Student:", self.name)
+
+    @classmethod
+    def show_school(cls):  # Class method
+        print("School:", cls.school)
+
+    @staticmethod
+    def is_passing(mark):  # Static method
+        return mark >= 40
+
+
+student = Student("Asha")
+student.show_name()
+Student.show_school()
+print("Passing:", Student.is_passing(75))
