@@ -1,0 +1,39 @@
+# Multiple inheritance
+class Writer:
+    def write(self):
+        print("Writing a story.")
+
+
+class Artist:
+    def draw(self):
+        print("Drawing an illustration.")
+
+
+class AuthorIllustrator(Writer, Artist):
+    pass
+
+
+# Multilevel inheritance
+class Person:
+    def introduce(self):
+        print("I am a person.")
+
+
+class Student(Person):
+    def study(self):
+        print("I am studying.")
+
+
+class GraduateStudent(Student):
+    def research(self):
+        print("I am doing research.")
+
+
+creator = AuthorIllustrator()
+creator.write()
+creator.draw()
+
+graduate = GraduateStudent()
+graduate.introduce()
+graduate.study()
+graduate.research()
