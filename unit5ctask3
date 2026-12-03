@@ -1,0 +1,6 @@
+from custom_package.greetings import greet
+from custom_package.math_tools import add
+
+
+print(greet("Asha"))
+print("Sum:", add(7, 5))
