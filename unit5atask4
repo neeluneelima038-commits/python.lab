@@ -1,0 +1,14 @@
+class BankAccount:
+    def __init__(self, owner, balance):
+        self.owner = owner
+        self._account_type = "Savings"  # Protected by convention
+        self.__balance = balance       # Private by name mangling
+
+    def show_details(self):
+        print("Owner:", self.owner)
+        print("Account type:", self._account_type)
+        print("Balance:", self.__balance)
+
+
+account = BankAccount("Asha", 1500)
+account.show_details()
